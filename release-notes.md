@@ -1,5 +1,12 @@
 #Release Notes
 
+**Version 2.0.1 - 2014-11-20**
+
+|Type|Issue|Comment|
+|----|-----|-----|
+|Inconsistency|Out of stock combinations selection|[#23](https://github.com/tzyganu/Switcher/issues/23)|
+|Bug fix|Fixed an error that appeared when trying cliking on the edit link in the cart for a configurable product|[Editing product link on shopping cart - “Cannot configure product”](http://magento.stackexchange.com/q/44786/146)|
+
 **Version 2.0.0 - 2014-11-19**
 
 |Type|Issue|Comment|
