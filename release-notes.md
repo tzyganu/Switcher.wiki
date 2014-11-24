@@ -1,6 +1,6 @@
 #Release Notes
 
-**Version 2.0.1 - 2014-11-24**
+**Version 2.0.2 - 2014-11-24**
 
 |Type|Issue|Comment|
 |----|-----|-----|
