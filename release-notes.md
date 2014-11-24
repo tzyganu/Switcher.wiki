@@ -1,5 +1,13 @@
 #Release Notes
 
+**Version 2.0.1 - 2014-11-24**
+
+|Type|Issue|Comment|
+|----|-----|-----|
+|Bug fix|Config.xml translate attribute|[#68](https://github.com/tzyganu/Switcher/issues/68)|
+|Bug Fix|Upgrade from 1.x resulted in loss of data|[#66](https://github.com/tzyganu/Switcher/issues/66)|
+|Bug fix|Translation files|The local file was not complete|
+
 **Version 2.0.1 - 2014-11-20**
 
 |Type|Issue|Comment|
