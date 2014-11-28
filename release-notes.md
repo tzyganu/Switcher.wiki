@@ -1,5 +1,13 @@
 #Release Notes
 
+
+**Version 2.1.0 - 2014-11-28**
+
+|Type|Issue|Comment|
+|----|-----|-----|
+|Improvement|Default values are loaded faster now|[#72](https://github.com/tzyganu/Switcher/issues/72)|
+|Improvement|Made compatible with CE 1.9.1||
+
 **Version 2.0.2 - 2014-11-24**
 
 |Type|Issue|Comment|
