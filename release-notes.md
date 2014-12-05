@@ -1,5 +1,11 @@
 #Release Notes
 
+**Version 2.1.1 - 2014-12-05**
+
+|Type|Issue|Comment|
+|----|-----|-----|
+|Bug Fix|Default values ignored on CE 1.9.1|On CE 1.9.1 even if you selected a default configuration the not of the selects had a selected value|
+|Improvement|Added title on the labels|The labels that replace the dropdowns now have a title attribute.|
 
 **Version 2.1.0 - 2014-11-28**
 
