@@ -1,5 +1,13 @@
 #Release Notes
 
+**Version 2.2.0 - 2015-03-23**
+
+|Type|Issue|Comment|
+|----|-----|-----|
+|Bug Fix|Re sizing label/option size result in white boarder instead|[#87](https://github.com/tzyganu/Switcher/issues/87)|
+|Improvement|alt and title tags|[#81](https://github.com/tzyganu/Switcher/issues/81)|
+
+
 **Version 2.1.1 - 2014-12-05**
 
 |Type|Issue|Comment|
