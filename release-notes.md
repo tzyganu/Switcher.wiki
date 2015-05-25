@@ -1,5 +1,12 @@
 #Release Notes
 
+**Version 2.3.0 - 2015-05-25**
+
+|Type|Issue|Comment|
+|----|-----|-----|
+|Bug Fix|Media block not retrieving correct images|[#115](https://github.com/tzyganu/Switcher/issues/115)|
+|Bug Fix|custom options showing the label instead of product images|[#109](https://github.com/tzyganu/Switcher/issues/109)|
+
 **Version 2.2.0 - 2015-03-23**
 
 |Type|Issue|Comment|
